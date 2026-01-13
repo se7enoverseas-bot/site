@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Se7en Overseas | Study Abroad Consultancy</title>
+  <meta name="description" content="Se7en Overseas helps students with Undergraduate and Masters admissions in USA, UK, Canada, Malaysia, and Singapore. Free counseling." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <div class="logo">Se7en</div>
+        <div>
+          <div class="brand-name">Se7en Overseas</div>
+          <div class="brand-tag">Study Abroad Consultancy</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#countries">Countries</a>
+        <a href="#services">Services</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Study Abroad made simple.</h1>
+          <p>
+            Get expert guidance for <b>Undergraduate</b> & <b>Masters</b> admissions across
+            <b>USA, UK, Canada, Malaysia, Singapore</b>.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Book Free Counseling</a>
+            <a class="btn" href="mailto:se7enoverseas@gmail.com">Email Us</a>
+          </div>
+          <div class="trust">
+            ✅ University Shortlisting • ✅ SOP/LOR • ✅ Visa Guidance • ✅ Scholarships Guidance
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Quick Inquiry</h3>
+          <p class="muted">We’ll respond within 24 hours.</p>
+
+          <!-- Formspree action will go here in Step 6 -->
+          <form id="leadForm" method="POST">
+            <label>Full Name<input name="name" required></label>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Phone/WhatsApp<input name="phone"></label>
+            <label>Interested Country
+              <select name="country" required>
+                <option value="">Select</option>
+                <option>USA</option><option>UK</option><option>Canada</option>
+                <option>Malaysia</option><option>Singapore</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="4" placeholder="Tell us your profile (UG/Masters), desired intake, etc."></textarea></label>
+            <button class="btn primary full" type="submit">Submit</button>
+            <p class="muted small">By submitting, you agree to be contacted by Se7en Overseas.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="countries" class="section">
+      <div class="container">
+        <h2>Top Destinations</h2>
+        <div class="grid">
+          <div class="tile"><h3>Study in USA</h3><p>STEM, research, scholarships & high ROI programs.</p></div>
+          <div class="tile"><h3>Study in UK</h3><p>1-year masters, top-ranked universities, global exposure.</p></div>
+          <div class="tile"><h3>Study in Canada</h3><p>Great PR pathways, co-op programs, strong job market.</p></div>
+          <div class="tile"><h3>Study in Malaysia</h3><p>Affordable education with global campus options.</p></div>
+          <div class="tile"><h3>Study in Singapore</h3><p>World-class universities and strong career opportunities.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="grid">
+          <div class="tile"><h3>Free Counseling</h3><p>Profile evaluation and best-fit country/university guidance.</p></div>
+          <div class="tile"><h3>University Shortlisting</h3><p>Safe/moderate/ambitious universities based on your profile.</p></div>
+          <div class="tile"><h3>SOP / LOR / Resume</h3><p>Structured writing support to maximize admit chances.</p></div>
+          <div class="tile"><h3>Visa Guidance</h3><p>Documentation, mock interviews, and end-to-end support.</p></div>
+          <div class="tile"><h3>Scholarships & Loans</h3><p>Options, eligibility, and guidance for education finance.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section">
+      <div class="container">
+        <h2>Programs We Support</h2>
+        <div class="grid">
+          <div class="tile"><h3>Undergraduate</h3><p>UG admissions planning, tests, essays, and applications.</p></div>
+          <div class="tile"><h3>Masters</h3><p>MS/MBA admissions support, SOP strategy and visa guidance.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p><b>Email:</b> <a href="mailto:se7enoverseas@gmail.com">se7enoverseas@gmail.com</a></p>
+        <p class="muted">Want a WhatsApp button? Send me your WhatsApp number and I’ll add it.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Se7en Overseas • All rights reserved
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
